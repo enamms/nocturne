@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 6bf2c6f947639de4e8ca1a1e51b23090
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7401408585397986320
+    second: moon_spritesheet_0
+  - first:
+      213: -8433083040241933941
+    second: moon_spritesheet_1
+  - first:
+      213: 3106845368137288190
+    second: moon_spritesheet_2
+  - first:
+      213: -4594998386163465434
+    second: moon_spritesheet_3
+  - first:
+      213: 2615936653111496187
+    second: moon_spritesheet_4
+  - first:
+      213: 968130581021493878
+    second: moon_spritesheet_5
+  - first:
+      213: -1886339313285827508
+    second: moon_spritesheet_6
+  - first:
+      213: 7065012422543179431
+    second: moon_spritesheet_7
+  - first:
+      213: -2834731904718807082
+    second: moon_spritesheet_8
+  - first:
+      213: 8119848534555331099
+    second: moon_spritesheet_9
+  - first:
+      213: -7254198118134945878
+    second: moon_spritesheet_10
+  - first:
+      213: 1558755974202354212
+    second: moon_spritesheet_11
+  - first:
+      213: -8378171841104726156
+    second: moon_spritesheet_12
+  - first:
+      213: -1267523680191524705
+    second: moon_spritesheet_13
+  - first:
+      213: -5058774519761030286
+    second: moon_spritesheet_14
+  - first:
+      213: 8922705565025053647
+    second: moon_spritesheet_15
+  - first:
+      213: 3973252377884531630
+    second: moon_spritesheet_16
+  - first:
+      213: -310784273121793421
+    second: moon_spritesheet_17
+  - first:
+      213: -1031355040080429424
+    second: moon_spritesheet_18
+  - first:
+      213: 8628772380235448930
+    second: moon_spritesheet_19
+  - first:
+      213: 2346110264234859454
+    second: moon_spritesheet_20
+  - first:
+      213: -5949412938959010566
+    second: moon_spritesheet_21
+  - first:
+      213: -6161168174655047226
+    second: moon_spritesheet_22
+  - first:
+      213: -4873670130630650987
+    second: moon_spritesheet_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: moon_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0146c22e4e517b660800000000000000
+      internalID: 7401408585397986320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b812201c7aba7fa80800000000000000
+      internalID: -8433083040241933941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef904ebc66bbd1b20800000000000000
+      internalID: 3106845368137288190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623cb3920594b30c0800000000000000
+      internalID: -4594998386163465434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd82a3b68cad4420800000000000000
+      internalID: 2615936653111496187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a8af152ad7f6d00800000000000000
+      internalID: 968130581021493878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c447eb9836062d5e0800000000000000
+      internalID: -1886339313285827508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 137
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae7863cd57fb0260800000000000000
+      internalID: 7065012422543179431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfd4c90a5209a8d0800000000000000
+      internalID: -2834731904718807082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a852ca83f7fa070800000000000000
+      internalID: 8119848534555331099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa76246fe39e35b90800000000000000
+      internalID: -7254198118134945878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a69d5cc40d1a510800000000000000
+      internalID: 1558755974202354212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477b5c79911cabb80800000000000000
+      internalID: -8378171841104726156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90d9c1bde9d86ee0800000000000000
+      internalID: -1267523680191524705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273b8d6706f9bc9b0800000000000000
+      internalID: -5058774519761030286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 70
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb28b6df61d3db70800000000000000
+      internalID: 8922705565025053647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab98ca8cf3d32730800000000000000
+      internalID: 3973252377884531630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a2cc6a95fdfabf0800000000000000
+      internalID: -310784273121793421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e72be2e04efa1f0800000000000000
+      internalID: -1031355040080429424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262c2ab33ce8fb770800000000000000
+      internalID: 8628772380235448930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbdd97eade0f8020800000000000000
+      internalID: 2346110264234859454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af44c3f04707f6da0800000000000000
+      internalID: -5949412938959010566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c97e3c30322f7aa0800000000000000
+      internalID: -6161168174655047226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moon_spritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 3
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593145786de3d5cb0800000000000000
+      internalID: -4873670130630650987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b5a7d4120889d240a5fbb0f3df69bfc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      moon_spritesheet_0: 7401408585397986320
+      moon_spritesheet_1: -8433083040241933941
+      moon_spritesheet_10: -7254198118134945878
+      moon_spritesheet_11: 1558755974202354212
+      moon_spritesheet_12: -8378171841104726156
+      moon_spritesheet_13: -1267523680191524705
+      moon_spritesheet_14: -5058774519761030286
+      moon_spritesheet_15: 8922705565025053647
+      moon_spritesheet_16: 3973252377884531630
+      moon_spritesheet_17: -310784273121793421
+      moon_spritesheet_18: -1031355040080429424
+      moon_spritesheet_19: 8628772380235448930
+      moon_spritesheet_2: 3106845368137288190
+      moon_spritesheet_20: 2346110264234859454
+      moon_spritesheet_21: -5949412938959010566
+      moon_spritesheet_22: -6161168174655047226
+      moon_spritesheet_23: -4873670130630650987
+      moon_spritesheet_3: -4594998386163465434
+      moon_spritesheet_4: 2615936653111496187
+      moon_spritesheet_5: 968130581021493878
+      moon_spritesheet_6: -1886339313285827508
+      moon_spritesheet_7: 7065012422543179431
+      moon_spritesheet_8: -2834731904718807082
+      moon_spritesheet_9: 8119848534555331099
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
